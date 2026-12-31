@@ -59,7 +59,7 @@ async def analyze_pdf(
 
         try:
             with fitz.open(stream=raw, filetype="pdf") as document:
-                resume_text = "\\n".join(page.get_text() for page in document)
+                resume_text = "\n".join(page.get_text() for page in document)
         except Exception as exc:
             raise HTTPException(status_code=400, detail="The PDF could not be read.") from exc
 
