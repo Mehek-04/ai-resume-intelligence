@@ -40,7 +40,7 @@ def test_analyze_rejects_blank_resume():
         "/api/analyze",
         json={"resume_text": " ", "job_description": "Python developer"},
     )
-    assert response.status_code == 422
+    assert response.status_code == 400
 
 
 def test_pdf_endpoint_extracts_and_analyzes_text():
