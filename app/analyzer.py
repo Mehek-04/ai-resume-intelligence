@@ -2,7 +2,7 @@
 import re
 from collections import Counter
 
-STOP_WORDS = {"and","the","for","with","that","this","from","you","your","are","was","will","have","has","had","our","their","they","about","into","over","under","using","use","used","who","what","when","where","how","can","able","ability","work","working","years","year","experience","required","preferred","strong","good","excellent","knowledge","skills","skill"}
+STOP_WORDS = {"and","the","for","with","that","this","from","you","your","are","was","will","have","has","had","our","their","they","about","into","over","under","using","use","used","who","what","when","where","how","can","able","ability","work","working","years","year","experience","required","preferred","strong","good","excellent","knowledge","skills","skill","developer","engineer","candidate","role","position"}
 
 def tokenize(text: str) -> list[str]:
     return re.findall(r"[a-zA-Z][a-zA-Z0-9+#.\\-]{1,}", text.lower())
